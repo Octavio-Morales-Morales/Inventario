@@ -1,0 +1,9 @@
+dto\ProductoBackupDTO.class
+model\Categoria.class
+service\BackupService.class
+repository\CategoriaRepository.class
+controller\BackupController.class
+Inventario\Inventario.class
+model\Producto.class
+repository\ProductoRepository.class
+controller\ProductoController.class
